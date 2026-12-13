@@ -43,6 +43,33 @@ The project is currently a frontend demonstration. Products and inventory are st
 - Heroicons
 - React Icons
 
+## Skills Demonstrated
+
+- Building reusable React components and composing a responsive page layout
+- Managing application state with React hooks and lifting shared cart state to the app level
+- Implementing client-side routing for home, shop, product, checkout, support, and legal pages
+- Creating searchable, filterable, sortable product collections
+- Handling stock limits, out-of-stock products, cart quantities, and item removal
+- Persisting browser state with `localStorage`
+- Validating Nigerian phone numbers, customer names, addresses, and checkout selections
+- Building accessible navigation, cart controls, focus behavior, and confirmation dialogs
+- Applying Tailwind CSS utility classes to create responsive, mobile-first interfaces
+- Connecting product details and catalog data from a structured local data source
+- Structuring an e-commerce frontend for future API and backend integration
+
+## Project Deliverables
+
+- Complete responsive storefront interface for a fictional multi-category retailer
+- Ten-product catalog across electronics, fashion, home, and beauty categories
+- Dedicated product detail experience for each catalog item
+- Functional search, category filtering, price sorting, and filter reset controls
+- Persistent shopping cart with quantity management and stock enforcement
+- Checkout interface with delivery and payment selection, price calculations, and form validation
+- Responsive navigation and footer with support and legal route links
+- FAQ, contact, shipping, returns, privacy, and terms sections
+- Social and brand presentation components
+- Production-ready Vite build configuration and npm scripts
+
 ## Project Structure
 
 ```text

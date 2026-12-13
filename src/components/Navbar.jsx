@@ -23,7 +23,7 @@ function Navbar({ cartCount, onCartClick }) {
     }`;
 
   return (
-    <nav className="relative top-0 z-50 w-full border-b border-gray-200 bg-white px-4 py-4 sm:px-6">
+    <nav className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white px-4 py-4 sm:px-6">
       <div className="flex w-full items-center justify-between gap-4">
         {/* Brand */}
         <Link
